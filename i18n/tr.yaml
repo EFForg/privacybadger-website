@@ -1,5 +1,5 @@
 privacyBadgerTitle:
-  other: ""
+  other: "Privacy Badger | EFF ile gizli takibe karşı savaşın"
 
 privacyBadgerLearns:
   other: Privacy Badger, önde gelen dijital haklar alanında faaliyet gösteren kar amacı gütmeyen kuruluş <a href='https://www.eff.org/'>EFF</a> tarafından, şirketlerin sizi çevrim içi ortamda izlemesini engellemek amacıyla geliştirilen ücretsiz bir tarayıcı eklentisidir.
@@ -29,7 +29,7 @@ browserNameFirefoxonAndroid:
   other: Android için Firefox
 
 browserNameSafari:
-  other: ""
+  other: "Safari"
 
 browserNameMicrosoftEdge:
   other: Edge
