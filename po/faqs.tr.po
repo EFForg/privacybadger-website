@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nPOT-Creation-Date: 2026-11-09 14:40-0500\nPO-Revision-Date: 2026-12-04 19:52+0000\nLast-Translator: Hakan YILMAZ <hakanyilmazzz93@gmail.com>\nLanguage-Team: Turkish <https://hosted.weblate.org/projects/privacy-badger/privacybadger-website-faqs/tr/>\nLanguage: tr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nPOT-Creation-Date: 2026-11-09 14:40-0500\nPO-Revision-Date: 2026-12-08 20:33+0000\nLast-Translator: Alexei <ghostwords@users.noreply.hosted.weblate.org>\nLanguage-Team: Turkish <https://hosted.weblate.org/projects/privacy-badger/privacybadger-website-faqs/tr/>\nLanguage: tr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.12.2.dev0\n"
 
 #. type: YAML Front Matter: question
 #: content/en/faqs/What-is-Privacy-Badger.md
@@ -180,7 +180,7 @@ msgstr "DNT geliştirildiğinde birçok web sitesi kullanıcıların takip edilm
 #: content/en/faqs/What-is-Global-Privacy-Control.md
 #, no-wrap
 msgid "GPC is meant to be a legally-binding request to all companies in places with applicable privacy laws. For example, [the California Consumer Privacy Act](https://theccpa.org) gives California residents the right to opt out of having their data sold. By sending the GPC signal, Privacy Badger is telling companies that you would like to exercise your rights.\n"
-msgstr "GPC, ilgili gizlilik yasalarının geçerli olduğu yerlerdeki tüm şirketlere yönelik yasal olarak bağlayıcı bir talep olarak tasarlanmıştır. Örneğin [Kaliforniya Tüketici Gizliliği Yasası](https://theccpa.org), Kaliforniya sakinlerine verilerinin satılmasını reddetme hakkı tanır. Privacy Badger GPC sinyalini göndererek şirketlere bu haklarınızı kullanmak istediğinizi bildirir.\n"
+msgstr "GPC, ilgili gizlilik yasalarının geçerli olduğu yerlerdeki tüm şirketlere yönelik yasal olarak bağlayıcı bir talep olarak tasarlanmıştır. Örneğin [Kaliforniya Tüketici Gizliliği Yasası (CCPA)](https://theccpa.org), Kaliforniya sakinlerine verilerinin satılmasını reddetme hakkı tanır. Privacy Badger GPC sinyalini göndererek şirketlere bu haklarınızı kullanmak istediğinizi bildirir.\n"
 
 #. type: Plain text
 #: content/en/faqs/What-is-Global-Privacy-Control.md
@@ -258,7 +258,7 @@ msgstr "Üçüncü parti takipçi nedir?"
 #: content/en/faqs/What-is-a-third-party-tracker.md
 #, no-wrap
 msgid "When you visit a webpage parts of the page may come from domains and servers other than the one you asked to visit. This is an essential feature of [hypertext](https://en.wikipedia.org/wiki/Hypertext). On the modern Web, embedded images and code often use cookies and other methods to track your browsing habits — often to display advertisements. The domains that do this are called \"third party trackers\", and you can read more about how they work [here](https://www.eff.org/wp/behind-the-one-way-mirror).\n"
-msgstr "Bir web sayfasını ziyaret ettiğinizde sayfanın bazı bölümleri, ziyaret etmek istediğiniz alan adından başka alan adlarından ve sunuculardan gelebilir. Bu, [hipermetnin](https://en.wikipedia.org/wiki/Hypertext) temel bir özelliğidir. Modern Web'de gömülü resimler ve kodlar, genellikle reklam göstermek amacıyla tarama alışkanlıklarınızı takip etmek için çoğu zaman çerezler ve başka yöntemler kullanır. Bunu yapan alan adlarına \"üçüncü parti takipçiler\" denir; nasıl çalıştıkları hakkında daha fazlasını [buradan](https://www.eff.org/wp/behind-the-one-way-mirror) okuyabilirsiniz.\n"
+msgstr "Bir web sayfasını ziyaret ettiğinizde sayfanın bazı bölümleri, ziyaret etmek istediğiniz alan adından başka alan adlarından ve sunuculardan gelebilir. Bu, [hipermetnin](https://tr.wikipedia.org/wiki/Hiper_metin) temel bir özelliğidir. Modern Web'de gömülü resimler ve kodlar, genellikle reklam göstermek amacıyla tarama alışkanlıklarınızı takip etmek için çoğu zaman çerezler ve başka yöntemler kullanır. Bunu yapan alan adlarına \"üçüncü parti takipçiler\" denir; nasıl çalıştıkları hakkında daha fazlasını [buradan](https://www.eff.org/wp/behind-the-one-way-mirror) okuyabilirsiniz.\n"
 
 #. type: YAML Front Matter: question
 #: content/en/faqs/What-about-tracking-by-the-sites-I-actively-visit,-like-NYTimes.com-or-Facebook.com.md
@@ -318,7 +318,7 @@ msgstr "Privacy Badger her çerezi takip çerezi olarak mı görüyor?"
 #: content/en/faqs/Does-Privacy-Badger-consider-every-cookie-to-be-a-tracking-cookie.md
 #, no-wrap
 msgid "No. Privacy Badger analyzes the cookies from each site; unique cookies that contain tracking IDs are disallowed, while \"low entropy\" cookies that perform other functions are allowed. For instance a cookie like LANG=fr that encodes the user's language preference, or a cookie that preserves a very small amount of information about ads the user has been shown, would be allowed provided that individual or small groups of users' reading habits could not be collected with them.\n"
-msgstr "Hayır. Privacy Badger her sitenin çerezlerini analiz eder; takip kimlikleri içeren benzersiz çerezlere izin verilmezken başka işlevler gören \"düşük entropili\" çerezlere izin verilir. Örneğin kullanıcının dil tercihini kodlayan LANG=fr gibi bir çerez ya da kullanıcıya gösterilen reklamlar hakkında çok az bilgi tutan bir çerez, bireylerin veya küçük kullanıcı gruplarının okuma alışkanlıkları bunlarla toplanamadığı sürece izinli olur.\n"
+msgstr "Hayır. Privacy Badger her sitenin çerezlerini analiz eder; takip kimlikleri içeren benzersiz çerezlere izin verilmezken başka işlevler gören \"düşük entropili\" çerezlere izin verilir. Örneğin kullanıcının dil tercihini kodlayan LANG=tr gibi bir çerez ya da kullanıcıya gösterilen reklamlar hakkında çok az bilgi tutan bir çerez, bireylerin veya küçük kullanıcı gruplarının okuma alışkanlıkları bunlarla toplanamadığı sürece izinli olur.\n"
 
 #. type: YAML Front Matter: question
 #: content/en/faqs/What-is-the-Privacy-Badger-license--Where-is-the-Privacy-Badger-source-code.md
@@ -366,7 +366,7 @@ msgstr "Yardıma ihtiyacım var! Bir hata buldum! Şimdi ne yapmalıyım?"
 #: content/en/faqs/I-found-a-bug!-What-do-I-do-now.md
 #, no-wrap
 msgid "If a website isn't working like it should, you can disable Privacy Badger just for that site, leaving Privacy Badger enabled and protecting you everywhere else. To do so, navigate to the site with the problem, click on Privacy Badger's icon in your browser toolbar, and click the \"**Disable for this site**\" button in Privacy Badger's popup. You can also let us know about broken sites using the \"**Report broken site**\" button.\n"
-msgstr "Bir web sitesi olması gerektiği gibi çalışmıyorsa Privacy Badger'ı yalnızca o site için devre dışı bırakabilir, böylece diğer her yerde etkin kalıp sizi korumasını sağlayabilirsiniz. Bunun için sorunlu siteye gidin, tarayıcı araç çubuğunuzdaki Privacy Badger simgesine tıklayın ve Privacy Badger açılır penceresindeki \"**Bu sitede devre dışı bırak**\" düğmesine tıklayın. Bozuk siteleri \"**Bozuk siteyi bildir**\" düğmesiyle bize de bildirebilirsiniz.\n"
+msgstr "Bir web sitesi olması gerektiği gibi çalışmıyorsa Privacy Badger'ı yalnızca o site için devre dışı bırakabilir, böylece diğer her yerde etkin kalıp sizi korumasını sağlayabilirsiniz. Bunun için sorunlu siteye gidin, tarayıcı araç çubuğunuzdaki Privacy Badger simgesine tıklayın ve Privacy Badger açılır penceresindeki \"**Bu site için devre dışı bırak**\" düğmesine tıklayın. Bozuk siteleri \"**Bozuk siteyi rapor et**\" düğmesiyle bize de bildirebilirsiniz.\n"
 
 #. type: Plain text
 #: content/en/faqs/I-found-a-bug!-What-do-I-do-now.md
@@ -426,13 +426,13 @@ msgstr "Firefox: Mozilla'nın [Eklentileri devre dışı bırakma veya kaldırma
 #: content/en/faqs/How-do-I-uninstall-remove-Privacy-Badger.md
 #, no-wrap
 msgid "Chrome: See the [Install and manage extensions](https://support.google.com/chrome_webstore/answer/2664769?hl=en) Chrome Web Store help page.\n"
-msgstr "Chrome: Chrome Web Mağazası'nın [Uzantıları yükleme ve yönetme](https://support.google.com/chrome_webstore/answer/2664769?hl=en) yardım sayfasına bakın.\n"
+msgstr "Chrome: Chrome Web Mağazası'nın [Uzantıları yükleme ve yönetme](https://support.google.com/chrome_webstore/answer/2664769?hl=tr) yardım sayfasına bakın.\n"
 
 #. type: Plain text
 #: content/en/faqs/How-do-I-uninstall-remove-Privacy-Badger.md
 #, no-wrap
 msgid "Edge: See the [Add or remove browser add-ons, extensions, and toolbars](https://support.microsoft.com/en-us/help/4027935/microsoft-edge-add-or-remove-browser-extensions) Microsoft help page.\n"
-msgstr "Edge: Microsoft'un [Tarayıcı eklentilerini, uzantılarını ve araç çubuklarını ekleme veya kaldırma](https://support.microsoft.com/en-us/help/4027935/microsoft-edge-add-or-remove-browser-extensions) yardım sayfasına bakın.\n"
+msgstr "Edge: Microsoft'un [Microsoft Edge'de uzantı ekleme, kapatma veya kaldırma](https://support.microsoft.com/tr-tr/edge/add-turn-off-or-remove-extensions-in-microsoft-edge) yardım sayfasına bakın.\n"
 
 #. type: YAML Front Matter: question
 #: content/en/faqs/Is-Privacy-Badger-breaking-YouTube.md
@@ -474,7 +474,7 @@ msgstr "Android'deki Chrome eklentileri desteklemez. Privacy Badger'ı Android'd
 #: content/en/faqs/Will-you-be-supporting-any-other-browsers-besides-Chrome-Firefox-Opera.md
 #, no-wrap
 msgid "Privacy Badger does not work with [Microsoft Edge Legacy](https://support.microsoft.com/en-us/help/4533505/what-is-microsoft-edge-legacy). Please switch to the new [Microsoft Edge](https://www.microsoft.com/en-us/edge) browser.\n"
-msgstr "Privacy Badger [Microsoft Edge Eski Sürüm](https://support.microsoft.com/en-us/help/4533505/what-is-microsoft-edge-legacy) ile çalışmaz. Lütfen yeni [Microsoft Edge](https://www.microsoft.com/en-us/edge) tarayıcısına geçin.\n"
+msgstr "Privacy Badger [Microsoft Edge Eski Sürüm](https://support.microsoft.com/tr-tr/edge/what-is-microsoft-edge-legacy) ile çalışmaz. Lütfen yeni [Microsoft Edge](https://explore.microsoft.com/tr-tr/edge/) tarayıcısına geçin.\n"
 
 #. type: YAML Front Matter: question
 #: content/en/faqs/Can-I-download-Privacy-Badger-directly-from-eff.org.md
